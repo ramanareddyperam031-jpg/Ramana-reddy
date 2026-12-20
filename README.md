@@ -34,8 +34,8 @@ I'm a B.Tech Information Technology student passionate about data engineering, d
 
 
 ### Connect With Me
-LinkedIn: 
-GitHub: https://github.com/ramanareddyperam031-jpg
-Email: peramramanareddy89@gmail.com 
+-LinkedIn: 
+-GitHub: https://github.com/ramanareddyperam031-jpg
+-Email: peramramanareddy89@gmail.com 
 
 Thanks for visiting my profile!
